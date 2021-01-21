@@ -1,0 +1,1 @@
+Utility classes to handle trading ticker operations using Java Streams
